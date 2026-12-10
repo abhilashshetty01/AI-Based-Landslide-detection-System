@@ -1,0 +1,24 @@
+{
+  "name": "bhukavach-ai-backend",
+  "version": "2.0.0",
+  "description": "BhuKavach AI — Pan-India Landslide Risk & Terrain Intelligence Backend API (Self-Contained Synthetic Engine)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": ["bhukavach", "landslide", "india", "disaster-intelligence", "geospatial", "api"],
+  "author": "BhuKavach AI Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "axios": "^1.6.0",
+    "node-cache": "^5.1.2",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
